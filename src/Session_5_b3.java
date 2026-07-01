@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Session_5_b2 {
+public class Session_5_b3 {
     static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         String regex = "^(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[@#$!%]).{8,}";
